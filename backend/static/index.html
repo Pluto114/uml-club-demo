@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>社团/协会审批系统 Demo</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="topbar">
+      <div class="brand">
+        <div class="logo">UML</div>
+        <div>
+          <div class="title">社团/协会审批系统（Demo）</div>
+          <div class="subtitle">按课程大作业用例：新协会申请/审批 + 大型活动申请/审批</div>
+        </div>
+      </div>
+      <div class="userbox">
+        <span id="me"></span>
+        <button class="btn" id="logoutBtn" style="display:none">退出</button>
+      </div>
+    </header>
+
+    <section id="loginPanel" class="card">
+      <h2>登录</h2>
+      <p class="muted">使用 Demo 账号快速测试：member1 / president1 / minister1 / teacher1，密码均为 123456</p>
+      <form id="loginForm" class="grid2">
+        <label>用户名
+          <input name="username" placeholder="member1" required />
+        </label>
+        <label>密码
+          <input name="password" type="password" placeholder="123456" required />
+        </label>
+        <div class="row">
+          <button class="btn primary" type="submit">登录</button>
+          <span id="loginMsg" class="muted"></span>
+        </div>
+      </form>
+    </section>
+
+    <section id="appPanel" style="display:none">
+      <nav class="tabs" id="tabs"></nav>
+
+      <section class="card" id="page"></section>
+
+      <section class="card">
+        <h3>新协会成立公示（Notice）</h3>
+        <div id="noticeList" class="list"></div>
+      </section>
+    </section>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
